@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520">
+  <rect width="860" height="520" fill="#f8fafc"/><text x="40" y="45" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a">primary-failover — falha e perda</text>
+  <text x="40" y="72" font-family="sans-serif" font-size="14" fill="#475569">Cinco publicações simuladas durante a indisponibilidade</text>
+  <rect x="40" y="110" width="780" height="220" rx="12" fill="white" stroke="#e2e8f0"/><text x="65" y="140" font-family="sans-serif" font-size="16" font-weight="bold" fill="#334155">Resultado da interrupção</text>
+  <rect x="120" y="220" width="150" height="70" rx="6" fill="#3b82f6"/><text x="195" y="260" text-anchor="middle" font-family="sans-serif" font-size="16" fill="white">5 publicadas</text>
+  <text x="335" y="260" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#94a3b8">→</text>
+  <rect x="400" y="220" width="150" height="70" rx="6" fill="#ef4444"/><text x="475" y="260" text-anchor="middle" font-family="sans-serif" font-size="16" fill="white">5 perdas</text>
+  <text x="650" y="260" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#94a3b8">→</text>
+  <rect x="680" y="220" width="110" height="70" rx="6" fill="#64748b"/><text x="735" y="260" text-anchor="middle" font-family="sans-serif" font-size="16" fill="white">0 entrega</text>
+  <rect x="40" y="350" width="780" height="138" rx="12" fill="white" stroke="#e2e8f0"/><text x="65" y="382" font-family="sans-serif" font-size="16" font-weight="bold" fill="#334155">Tempo observado</text>
+  <rect x="120" y="420" width="430" height="38" rx="19" fill="#e2e8f0"/><rect x="120" y="420" width="430" height="38" rx="19" fill="#f59e0b"/><text x="335" y="445" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#78350f">duração aproximada: 50,971 ms</text>
+  <text x="650" y="445" font-family="sans-serif" font-size="15" fill="#334155">configurado: 50 ms</text>
+</svg>

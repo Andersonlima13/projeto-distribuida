@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520">
+  <rect width="860" height="520" fill="#f8fafc"/><text x="40" y="45" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a">steady-fanout — fanout estável</text>
+  <text x="40" y="72" font-family="sans-serif" font-size="14" fill="#475569">100 publicações × 10 inscritos = 1000 entregas</text>
+  <rect x="40" y="110" width="780" height="210" rx="12" fill="white" stroke="#e2e8f0"/><text x="65" y="140" font-family="sans-serif" font-size="16" font-weight="bold" fill="#334155">Volume de mensagens</text>
+  <line x1="100" y1="280" x2="760" y2="280" stroke="#94a3b8"/><rect x="180" y="248" width="120" height="32" rx="4" fill="#3b82f6"/><text x="240" y="268" text-anchor="middle" font-family="sans-serif" font-size="15" fill="white">100</text>
+  <text x="240" y="305" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">publicadas</text>
+  <rect x="480" y="112" width="120" height="168" rx="4" fill="#22c55e"/><text x="540" y="132" text-anchor="middle" font-family="sans-serif" font-size="15" fill="white">1000</text><text x="540" y="305" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">entregues</text>
+  <rect x="40" y="348" width="780" height="140" rx="12" fill="white" stroke="#e2e8f0"/><text x="65" y="378" font-family="sans-serif" font-size="16" font-weight="bold" fill="#334155">Latência sintética</text>
+  <rect x="110" y="405" width="180" height="38" rx="6" fill="#dbeafe"/><text x="200" y="429" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d4ed8">p50: 3 ms</text>
+  <rect x="340" y="405" width="180" height="38" rx="6" fill="#bfdbfe"/><text x="430" y="429" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d4ed8">p99: 5 ms</text>
+  <rect x="570" y="405" width="180" height="38" rx="6" fill="#93c5fd"/><text x="660" y="429" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1e3a8a">p99.9: 5 ms</text>
+</svg>

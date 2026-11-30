@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520">
+  <rect width="860" height="520" fill="#f8fafc"/><text x="40" y="45" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a">burst-publisher — rajada e justiça</text>
+  <text x="40" y="72" font-family="sans-serif" font-size="14" fill="#475569">Vazão aceita por publicador e rejeições THROTTLE</text>
+  <rect x="40" y="100" width="780" height="300" rx="12" fill="white" stroke="#e2e8f0"/><text x="65" y="130" font-family="sans-serif" font-size="16" font-weight="bold" fill="#334155">Aceitas e rejeitadas</text>
+  <line x1="100" y1="350" x2="760" y2="350" stroke="#94a3b8"/><line x1="100" y1="350" x2="100" y2="150" stroke="#94a3b8"/>
+  <g font-family="sans-serif" font-size="13" fill="#334155"><text x="145" y="370">P1</text><text x="280" y="370">P2</text><text x="415" y="370">P3</text><text x="550" y="370">P4</text></g>
+  <rect x="125" y="150" width="55" height="200" rx="4" fill="#22c55e"/><text x="152" y="145" text-anchor="middle" fill="#166534" font-family="sans-serif" font-size="13">100</text>
+  <rect x="260" y="250" width="55" height="100" rx="4" fill="#22c55e"/><text x="287" y="245" text-anchor="middle" fill="#166534" font-family="sans-serif" font-size="13">50</text>
+  <rect x="395" y="284" width="55" height="66" rx="4" fill="#22c55e"/><text x="422" y="279" text-anchor="middle" fill="#166534" font-family="sans-serif" font-size="13">33</text>
+  <rect x="530" y="300" width="55" height="50" rx="4" fill="#22c55e"/><text x="557" y="295" text-anchor="middle" fill="#166534" font-family="sans-serif" font-size="13">25</text>
+  <rect x="650" y="158" width="115" height="192" rx="8" fill="#fee2e2"/><text x="708" y="205" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#991b1b">192</text><text x="708" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">THROTTLE</text>
+  <rect x="650" y="248" width="115" height="102" rx="8" fill="#dcfce7"/><text x="708" y="285" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#166534">208</text><text x="708" y="312" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">aceitas</text>
+  <rect x="40" y="420" width="780" height="68" rx="12" fill="white" stroke="#e2e8f0"/><text x="65" y="462" font-family="sans-serif" font-size="17" fill="#334155">Índice de Jain: </text><text x="200" y="462" font-family="sans-serif" font-size="22" font-weight="bold" fill="#7c3aed">0.760940</text>
+  <rect x="350" y="444" width="430" height="18" rx="9" fill="#ede9fe"/><rect x="350" y="444" width="327" height="18" rx="9" fill="#8b5cf6"/><text x="780" y="462" text-anchor="end" font-family="sans-serif" font-size="12" fill="#475569">perfeito = 1</text>
+</svg>

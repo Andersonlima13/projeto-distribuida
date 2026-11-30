@@ -251,6 +251,8 @@ Valida observabilidade de falha:
 
 O `primary-failover` atual é principalmente um cenário simulável no pacote `scenarios`. A execução real com dois processos brokers, heartbeat UDP e promoção ainda não está integrada ao `cmd/broker`.
 
+Os gráficos e a explicação individual de cada resultado estão em [`results/analise-cenarios/`](results/analise-cenarios/README.md).
+
 ## Métricas e evidências
 
 O pacote `metrics` coleta:

@@ -1,0 +1,5 @@
+cenario,published,delivered,overflow_loss,failover_loss,network_loss,throttled,p50_ms,p99_ms,p99_9_ms,jain,duration_ns
+steady-fanout,100,1000,0,0,0,0,3.000000,5.000000,5.000000,0.000000,1028900
+burst-publisher,208,208,0,0,0,192,1.000000,1.000000,1.000000,0.760940,0
+slow-subscriber,100,1000,25,0,0,0,2.000000,2.000000,2.000000,0.000000,0
+primary-failover,5,0,0,5,0,0,0.000000,0.000000,0.000000,0.000000,50971000
