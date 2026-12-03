@@ -53,35 +53,126 @@ sequenceDiagram
 
 ## 3. Proteção e tolerância
 
+### 3.1 UDP
+
 ```mermaid
 flowchart LR
-    P[Publicação] --> TB[Token bucket]
-    TB --> DRR[DRR]
-    DRR --> SEQ[Sequência]
-    SEQ --> F[Fila por inscrito]
-    F -->|cheia| OLD[Drop-oldest]
-    OLD --> GAP[GAP]
-    F -->|atrasa muito| DEG[Degradado]
+    PUB[Publicação] -->|datagrama| UDP[UDP]
+    UDP --> BROKER[Broker]
 ```
+
+> UDP prioriza latência e permite perda observável.
+
+### 3.2 At-most-once
+
+```mermaid
+flowchart LR
+    PUB[PUBLISH] --> BR[Broker]
+    BR -->|DEU CERTO| DEL[DELIVER]
+    BR -->|PERDEU| X[Sem nova tentativa]
+```
+
+> A mensagem é enviada uma vez e não usa retransmissão.
+
+### 3.3 Sequência por tópico
+
+```mermaid
+flowchart LR
+    L10[10] --> L11[11]
+    L11 --> L12[12]
+    L12 --> CHECK[Cliente detecta salto]
+```
+
+> Sequência permite deduplicar e detectar lacunas.
+
+### 3.4 Filas por inscrito
+
+```mermaid
+flowchart LR
+    PUB[Publicação] --> A[Fila A]
+    PUB --> B[Fila B]
+    PUB --> C[Fila C]
+```
+
+> Cada inscrito possui limites independentes de mensagens e bytes.
+
+### 3.5 Drop-oldest
+
+```mermaid
+flowchart LR
+    OLD[8] --> REMOVE[Removida]
+    QUEUE[9 - 10] --> NEW[+ 11]
+    REMOVE --> GAP[GAP 8]
+```
+
+> Com overflow, remove o evento antigo e preserva o atual.
+
+### 3.6 Token bucket
+
+```mermaid
+flowchart LR
+    P1[Publicador] -->|tem token?| TB[Token bucket]
+    TB -->|sim| OK[Admitir]
+    TB -->|não| TH[THROTTLE]
+```
+
+> Limita a taxa média e a rajada de cada publicador.
+
+### 3.7 DRR
+
+```mermaid
+flowchart LR
+    P1[P1] --> DRR[DRR]
+    P2[P2] --> DRR
+    P3[P3] --> DRR
+    DRR --> TURN[Turnos alternados]
+```
+
+> Distribui o ingresso entre publicadores com justiça.
+
+### 3.8 Degradação
+
+```mermaid
+flowchart LR
+    NORMAL[Normal] --> PRESSAO[Pressão]
+    PRESSAO --> PERSISTENTE[Lento persistente]
+    PERSISTENTE --> DISC[Remove inscrição]
+```
+
+> Fila lenta escalona níveis e pode ser desconectada.
+
+### 3.9 Replicação assíncrona
+
+```mermaid
+flowchart LR
+    P[Primário] -->|snapshot| R[Réplica]
+    P --> MSG[Mensagens em trânsito]
+    MSG -. não replicadas .-> R
+```
+
+> Replica tópicos, sessões e epoch — não todo o fluxo de mensagens.
+
+### 3.10 Heartbeat e promoção
 
 ```mermaid
 flowchart LR
     HB[Heartbeat] -->|timeout| PROMO[Réplica promove]
     PROMO --> EPOCH[++ epoch]
-    EPOCH --> RESUME[Cliente envia RESUME]
-    RESUME --> GAP[Intervalo ausente vira GAP]
+    EPOCH --> PRIMARY[Novo primário]
 ```
 
-**Frases:**
-> Token bucket limita publicador.
+> Timeout único promove a réplica uma vez.
 
-> DRR distribui ingresso.
+### 3.11 Resume e GAP
 
-> Fila lenta não bloqueia fila saudável.
+```mermaid
+flowchart LR
+    CLIENTE[Cliente] -->|último cursor| BROKER[BROKER]
+    BROKER --> AUSENTE[Intervalo ausente]
+    AUSENTE --> GAP[GAP]
+```
 
-> Drop-oldest prefere evento recente.
-
-> Falha → réplica → epoch → resume → GAP.
+> Reconexão envia sequência conhecida; intervalo ausente vira GAP.
 
 ---
 
